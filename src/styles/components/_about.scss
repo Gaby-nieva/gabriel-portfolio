@@ -1,0 +1,24 @@
+.about {
+    padding: 6rem 2rem;
+    display: flex;
+    justify-content: center;
+}
+
+.about-container {
+    max-width: 800px;
+    text-align: center;
+}
+
+.about-container h2 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    color: #38bdf8;
+}
+
+.about-container p {
+  margin-bottom: 1.5rem;
+  line-height: 1.8;
+  color: #cbd5e1;
+  font-size: 1.05rem;
+}
+
